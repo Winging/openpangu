@@ -43,7 +43,7 @@ The openPangu-Embedded-1B is a high-efficiency fast-thinking language model desi
 | MBPP       |      Pass@1      | 54.09  |
 | HumanEval   |    Pass@1       | 56.71  |
 
-**Note:** The system prompt is left empty.
+**Note:** The system prompt is left empty during the evaluation.
 
 
 ## 4. Deployment
@@ -57,7 +57,7 @@ Atlas 800T A2 (64GB), please refer to [[Atlas 800T A2](https://www.hiascend.com/
 #### System Requirements & Dependencies
 
 - System: Linux (OpenEuler ≥ 24.03 recommended)
-- CANN==8.1.RC1: [CANN Install](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/82RC1alpha002/softwareinst/instg/instg_0001.html?Mode=PmIns&OS=Ubuntu&Software=cannToolKit)
+- CANN==8.1.RC1: [[CANN Install]](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/82RC1alpha002/softwareinst/instg/instg_0001.html?Mode=PmIns&OS=Ubuntu&Software=cannToolKit)
 - python==3.10
 - torch==2.1.0
 - torch-npu==2.1.0.post12
@@ -88,7 +88,11 @@ The following provides a simple inference example of openPangu-Embedded-1B based
 cd inference
 python generate.py
 ```
-The openPangu-Embedded-1B model inference has been adapted for Ascend MindIE version 2.2.T10 (to be released soon), and can be deployed on OrangePi AIpro (Ascend Atlas 200I A2) for inference. The adapted package will be available for download on [Ascend Community ModelZoo](https://gitee.com/ascend/ModelZoo-PyTorch/blob/master/MindIE/LLM/Pangu/openPangu-Embedded-1B-OrangePi/README.md). Before downloading the image, you need to apply for permissions. Please wait patiently until the permission application is approved, then follow the guidelines to download the corresponding image file and installation guide to complete the inference deployment.
+
+### 4.4 Using Inference Framework
+**vllm_ascend：** [[vllm_ascend_for_openpangu_embedded_1b]](inference/vllm_ascend_for_openpangu_embedded_1b.md)
+
+**Ascend Atlas 200I A2 Inference：** The openPangu-Embedded-1B model inference has been adapted for Ascend MindIE version 2.2.T10 ([[download link]](https://support.huawei.com/enterprise/zh/ascend-computing/mindie-pid-261803968/software/266130647?idAbsPath=fixnode01|23710424|251366513|254884019|261408772|261803968)), and can be deployed on OrangePi AIpro (Ascend Atlas 200I A2) for inference. The adapted package will be available for download on [[Ascend Community ModelZoo]](https://gitee.com/ascend/ModelZoo-PyTorch/blob/master/MindIE/LLM/Pangu/openPangu-Embedded-1B-OrangePi/README.md). Before downloading the image, you need to apply for permissions. Please wait patiently until the permission application is approved, then follow the guidelines to download the corresponding image file and installation guide to complete the inference deployment.
 
 ## 5. Model License
 

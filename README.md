@@ -55,7 +55,7 @@ Atlas 800T A2 (64GB)，驱动与固件安装包获取请参照 [[Atlas 800T A2](
 ##### 软件环境
 
 - 操作系统：Linux（推荐 openEuler>=24.03）
-- CANN==8.1.RC1，安装准备及流程请参照 [CANN Install](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/82RC1alpha002/softwareinst/instg/instg_0001.html?Mode=PmIns&OS=Ubuntu&Software=cannToolKit)
+- CANN==8.1.RC1，安装准备及流程请参照 [[CANN Install](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/82RC1alpha002/softwareinst/instg/instg_0001.html?Mode=PmIns&OS=Ubuntu&Software=cannToolKit)]
 - python==3.10
 - torch==2.1.0
 - torch-npu==2.1.0.post12
@@ -85,7 +85,12 @@ fi
 cd inference
 python generate.py
 ```
-同时，openPangu-Embedded-1B 模型推理已适配昇腾 MindIE 2.2.T10（将于近期发布），支持 OrangePi AIpro (昇腾 Atlas 200I A2) 推理部署。届时可前往 [昇腾社区ModelZoo](https://gitee.com/ascend/ModelZoo-PyTorch/blob/master/MindIE/LLM/Pangu/openPangu-Embedded-1B-OrangePi/README.md) 下载适配，下载镜像前需要申请权限，耐心等待权限申请通过后，根据指南下载对应版本文件和安装指导完成推理部署。
+
+
+### 4.4 使用推理框架
+**vllm_ascend：** 参考[[vllm_ascend_for_openpangu_embedded_1b.zh]](inference/vllm_ascend_for_openpangu_embedded_1b.zh.md)
+
+**昇腾 Atlas 200I A2推理：** openPangu-Embedded-1B 模型推理已适配昇腾 MindIE 2.2.T10（[[下载链接]](https://support.huawei.com/enterprise/zh/ascend-computing/mindie-pid-261803968/software/266130647?idAbsPath=fixnode01|23710424|251366513|254884019|261408772|261803968)），支持 OrangePi AIpro (昇腾 Atlas 200I A2) 推理部署。届时可前往 [[昇腾社区ModelZoo]](https://gitee.com/ascend/ModelZoo-PyTorch/blob/master/MindIE/LLM/Pangu/openPangu-Embedded-1B-OrangePi/README.md) 下载适配，下载镜像前需要申请权限，耐心等待权限申请通过后，根据指南下载对应版本文件和安装指导完成推理部署。
 
 ## 5. 模型许可证
 
